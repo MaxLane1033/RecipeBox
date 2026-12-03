@@ -33,13 +33,25 @@
     "start:api": "pnpm --filter @recipebox/api start",
     "check": "pnpm lint && pnpm typecheck && pnpm build:api",
     "env:setup": "node scripts/setup.mjs",
+    "demo:record": "node --env-file-if-exists=.env.demo scripts/demo/record.mjs",
+    "demo:render": "node scripts/demo/render.mjs",
+    "typecheck:demo": "tsc -p scripts/demo/video/tsconfig.json",
     "build:mobile": "pnpm --filter @recipebox/mobile run export",
     "dev:web": "pnpm --filter @recipebox/mobile run web",
     "build:web": "pnpm --filter @recipebox/mobile run export:web"
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
     "concurrently": "catalog:",
+    "playwright": "1.65.1",
+    "react": "catalog:",
+    "react-dom": "19.3.0",
+    "remotion": "4.0.547",
     "typescript": "catalog:"
   },
   "pnpm": {

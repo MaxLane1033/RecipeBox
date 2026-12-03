@@ -1,0 +1,8 @@
+{
+  "file": "macos-arrow.svg",
+  "source": "https://github.com/daviddarnes/mac-cursors/blob/7721a29ce0b6ae098f8296fe15c6977784806957/src/svg/default.svg",
+  "commit": "7721a29ce0b6ae098f8296fe15c6977784806957",
+  "license": "Apple User Agreement, as stated by upstream",
+  "licenseUrl": "http://images.apple.com/legal/sla/docs/OSX1011.pdf",
+  "changes": "Added an accessible title. Original artwork, viewBox and transparent padding are preserved."
+}

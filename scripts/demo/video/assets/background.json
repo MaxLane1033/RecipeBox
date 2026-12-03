@@ -1,0 +1,11 @@
+{
+  "file": "slide-background.png",
+  "source": {
+    "deck": "Little Chef.pptx",
+    "slide": 13,
+    "part": "ppt/media/image3.png",
+    "sha256": "3e2b9dd967219d02da7075513f4708ef24d0039690594382d9086005906929e8"
+  },
+  "slide": { "width": 18288000, "height": 10287000 },
+  "placement": { "x": 0, "y": -105322, "width": 18288000, "height": 10497644 }
+}

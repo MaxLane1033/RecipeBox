@@ -3,6 +3,7 @@ dist/
 .expo/
 .expo-shared/
 coverage/
+artifacts/demos/
 .env
 .env.*
 !.env.example

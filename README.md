@@ -121,6 +121,14 @@ Unexpected failures are logged with their request ID and return a generic messag
 
 `pnpm dev:web` starts Expo for browser development. `pnpm build:web` exports the browser bundle to `apps/mobile/dist/web`; CI checks this alongside iOS and Android exports.
 
+`pnpm demo:record --plan` previews the 40-second product demo storyboard. With the
+app running and demo credentials configured, `pnpm demo:record --name take-01`
+captures clean footage and component assets into a uniquely named directory under
+`artifacts/demos/`. `pnpm demo:render` turns the latest completed capture into a
+1920×1080 presentation MP4 with component zooms and transitions, without added text.
+See [the demo recording guide](scripts/demo/README.md) for browser installation,
+credentials, scene functions, timing, and replacing the draft content.
+
 | Command                             | Purpose                                                                       |
 | ----------------------------------- | ----------------------------------------------------------------------------- |
 | `pnpm env:setup`                    | Create missing local environment files and a random auth secret               |
